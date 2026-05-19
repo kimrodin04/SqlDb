@@ -1,4 +1,4 @@
-USE Friends;
+USE friends;
 GO
 
 --assigned in SELECT, and used in WHERE
